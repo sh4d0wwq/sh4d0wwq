@@ -1,7 +1,6 @@
 # Yahor Lashchenka
 
 **Software Quality Engineer • EPAM Systems**  
-**4th-year Student • BSUIR**
 
 ---
 
