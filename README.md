@@ -25,6 +25,17 @@ I actively develop my skills in using AI for work: writing custom skills, rules,
 
 ---
 
+## Selected projects
+
+Project | What it does
+--- | ---
+[MPP](https://github.com/sh4d0wwq/MPP) | C# test framework with parameterized tests, parallel execution and a custom thread pool.
+[spp5](https://github.com/sh4d0wwq/spp5) | ATLAS brings three museum collections together through a federated GraphQL API and a React gallery.
+[stm32-wifi-sensor-mailer](https://github.com/sh4d0wwq/stm32-wifi-sensor-mailer) | Two STM32 boards collect analog sensor readings and send reports over Wi-Fi.
+[FlightSearchApp](https://github.com/sh4d0wwq/FlightSearchApp) | Android flight search with saved trips, weather caching and reminders.
+[spp4](https://github.com/sh4d0wwq/spp4) | Multiplayer chess with WebSocket updates, spectators and offline move recovery.
+[Dobratimia](https://github.com/sh4d0wwq/Dobratimia) | A TypeScript self-assessment and self-help platform for medical students.
+
 ## 🚀 Current Focus
 
 - 🧪 Test Automation in DSL
